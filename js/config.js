@@ -18,11 +18,11 @@ export const CONFIG = {
       "Многоразовые свечи ручной работы: премиальная эстетика живого огня без копоти и лишних расходов",
     social: {
       instagram: "https://instagram.com/warm_candles",
-      telegram: "https://t.me/warm_candles",
-      vk: "https://vk.com/warm_candles",
+      telegram: "https://vk.com/candles_kerch",
+      vk: "https://vk.com/candles_kerch",
     },
     contacts: {
-      email: "hello@warmcandles.ru",
+      email: "stroybazakerch@mail.ru",
       phone: "+79886708838",
       phoneFormatted: "+7 (988) 670-88-38",
       workHours: "Пн-Пт: 10:00 — 19:00",

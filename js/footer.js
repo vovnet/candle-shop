@@ -57,7 +57,6 @@ export function renderFooter() {
       <div class="footer-bottom">
         <div class="container">
           <p>© ${currentYear} ${CONFIG.SITE.name}. Все права защищены.</p>
-          <p class="footer-made-with">Сделано с 🕯️ и любовью</p>
         </div>
       </div>
     </footer>
